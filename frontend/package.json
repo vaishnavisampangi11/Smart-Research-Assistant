@@ -1,0 +1,33 @@
+{
+    "name": "smart-research-assistant-frontend",
+    "private": true,
+    "version": "0.1.0",
+    "type": "module",
+    "scripts": {
+        "dev": "vite",
+        "build": "tsc -b && vite build",
+        "preview": "vite preview",
+        "lint": "eslint ."
+    },
+    "dependencies": {
+        "axios": "^1.7.7",
+        "clsx": "^2.1.1",
+        "react": "^19.1.1",
+        "react-dom": "^19.1.1",
+        "reactflow": "^11.11.4",
+        "recharts": "^2.13.3",
+        "tailwind-merge": "^2.5.2",
+        "zustand": "^5.0.2"
+    },
+    "devDependencies": {
+        "@types/react": "^19.1.13",
+        "@types/react-dom": "^19.1.9",
+        "@vitejs/plugin-react": "^5.0.2",
+        "autoprefixer": "^10.4.20",
+        "eslint": "^9.35.0",
+        "postcss": "^8.4.49",
+        "tailwindcss": "^3.4.14",
+        "typescript": "~5.8.3",
+        "vite": "^7.1.6"
+    }
+}
